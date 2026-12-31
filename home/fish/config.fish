@@ -5,3 +5,4 @@ set -g fish_prompt_pwd_dir_length 0
 # Add path
 fish_add_path $HOME/.local/bin
 fish_add_path $HOME/.cargo/bin
+fish_add_path $HOME/.ghcup/bin

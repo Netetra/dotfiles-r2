@@ -69,6 +69,8 @@ def main():
         ConfigLink(source=repo / "home/wofi", target=home / ".config/wofi", override=True),
         ConfigLink(source=repo / "home/systemd", target=home / ".config/systemd", override=True),
         ConfigLink(source=repo / "home/FreeCAD", target=home / ".var/app/org.freecad.FreeCAD/config/FreeCAD", override=True),
+        ConfigLink(source=repo / "home/kicad", target=home / ".config/kicad", override=True),
+        ConfigLink(source=repo / "home/.bashrc", target=home / ".bashrc", override=True),
     ]
     for config_link in config_links:
         create_link(config_link)
